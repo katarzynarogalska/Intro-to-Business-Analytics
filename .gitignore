@@ -52,3 +52,9 @@ desktop.ini
 # Generated outputs
 outputs/
 figures/
+
+/datasets
+/docs
+/predict-optimize
+/Claude.md
+/Project_*

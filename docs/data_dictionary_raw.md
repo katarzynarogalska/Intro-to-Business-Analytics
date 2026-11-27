@@ -1,6 +1,6 @@
 # Data Dictionary: EV Charging Station Usage (raw)
 
-Source: `datasets/EVChargingStationUsage.csv`, as loaded with `pd.read_csv(..., low_memory=False)` and before any cleaning. For the cleaned version, see [`data_dictionary.md`](data_dictionary.md).
+Source: `datasets/EVChargingStationUsage.csv`, as loaded with `pd.read_csv(..., low_memory=False)` and before any cleaning. For the cleaning steps and the cleaned columns, see [`01_data_preparation.md`](01_data_preparation.md).
 
 - **Raw data:** 259,415 rows × 33 columns
 - **Exact duplicate rows:** 4
